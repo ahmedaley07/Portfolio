@@ -1,3 +1,10 @@
+// FOOTER COMPONENT
+// Edit the footer here; it appears on every page.
+// Kept as JS (not fetched .html) so it also works when a page is opened
+// straight from the folder (file://), not only on a server.
+// Links/images use paths from the site root; shared.js fixes them per page.
+window.SITE_COMPONENTS = window.SITE_COMPONENTS || {};
+window.SITE_COMPONENTS.footer = `
 <footer id="contact" class="w-full bg-black text-white py-16 md:py-24 px-6 md:px-12 font-manrope">
     <div class="w-full max-w-none flex flex-col justify-between">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-20 md:mb-28">
@@ -19,7 +26,7 @@
             </div>
         </div>
         <div class="w-full my-6 sm:my-10 text-center select-none overflow-hidden">
-            <img src="https://raw.githubusercontent.com/driverzero07/Images/f46948b466002849b90d1ccd970d6860e3a36565/AHMED%20ALI.svg" alt="AHMED ALI" class="w-full h-auto object-contain select-none pointer-events-none" />
+            <img src="assets/images/icons/ahmed-ali-wordmark.svg" alt="AHMED ALI" class="w-full h-auto object-contain select-none pointer-events-none" />
         </div>
         <div class="grid grid-cols-3 text-base sm:text-lg font-normal text-gray-300 pt-8 sm:pt-12">
             <div class="text-left">
@@ -34,3 +41,4 @@
         </div>
     </div>
 </footer>
+`;

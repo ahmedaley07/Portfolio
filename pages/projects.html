@@ -4,11 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects Gallery - Ahmed Ali</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/icons/logo.svg">
+  <meta name="description" content="Selected projects by Ahmed Ali: 3D renders, product visualization, graphic design and websites.">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
 
-    <!-- Google Fonts: Manrope, Montserrat, Syne & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:ital,wght@1,900&family=Syne:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
     <!-- FontAwesome for Social & Navigation Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -31,9 +30,10 @@
         }
     </script>
 
-    <link rel="stylesheet" href="typography.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="transition.css">
+    <link rel="stylesheet" href="../assets/css/typography.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/transition.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
     <style>
         .filter-btn.active {
             background-color: #e30613;
@@ -115,11 +115,14 @@
     <!-- Lenis Smooth Scroll Library -->
     <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@0.2.28/bundled/lenis.js"></script>
     <!-- GSAP & ScrollTrigger & SplitType -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://unpkg.com/split-type"></script>
-    <script src="shared.js"></script>
-    <script src="script.js"></script>
+    <script src="https://unpkg.com/split-type@0.3.4"></script>
+    <script src="../components/header.js"></script>
+    <script src="../components/footer.js"></script>
+    <script src="../assets/js/shared.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/animations.js"></script>
     <script>
         /*
          ==================================================================
@@ -131,61 +134,61 @@
                 title: "Sneakers Poster",
                 year: "2026",
                 category: "Graphic Design",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/Poster_Mockup_3.png"
+                imageUrl: "../assets/images/projects/poster-mockup.webp"
             },
             {
                 title: "WatchTower 3D Render",
                 year: "2023",
                 category: "3D Modelling",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/behance_img_1%20(1).png"
+                imageUrl: "../assets/images/projects/behance-cover.webp"
             },
             {
                 title: "Agency Website",
                 year: "2026",
                 category: "Web Development",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/RR%20mockup%20(2).png"
+                imageUrl: "../assets/images/projects/rr-mockup.webp"
             },
             {
                 title: "Porsche 911 3D Render",
                 year: "2025",
                 category: "3D Modelling",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/wide.webp"
+                imageUrl: "../assets/images/projects/porsche-911-wide.webp"
             },
             {
                 title: "Type Design",
                 year: "2024",
                 category: "Graphic Design",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/Type%20Design%20mockup.webp"
+                imageUrl: "../assets/images/projects/type-design-mockup.webp"
             },
             {
                 title: "Luxury Website",
                 year: "2025",
                 category: "Web Development",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/Luxury_Mockup_3.webp"
+                imageUrl: "../assets/images/projects/luxury-mockup.webp"
             },
             {
                 title: "Purse 3D Render",
                 year: "2025",
                 category: "3D Modelling",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/purse%201.webp"
+                imageUrl: "../assets/images/projects/purse.webp"
             },
             {
                 title: "StellarBrew Coffee Co.",
                 year: "2025",
                 category: "Graphic Design",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/Coffee%20mockup.webp"
+                imageUrl: "../assets/images/projects/coffee-mockup.webp"
             },
             {
                 title: "RenderRealm Website",
                 year: "2026",
                 category: "Web Development",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/website.webp"
+                imageUrl: "../assets/images/projects/website.webp"
             },
             {
                 title: "PS5 Controller",
                 year: "2023",
                 category: "3D Modellingn",
-                imageUrl: "https://raw.githubusercontent.com/driverzero07/Images/main/PS5%20Controller%2001%20e.webp"
+                imageUrl: "../assets/images/projects/ps5-controller.webp"
             }
             
             
@@ -199,7 +202,8 @@
                             src="${item.imageUrl}"
                             alt="${item.title}"
                             class="w-full h-full object-cover object-center"
-                            onerror="this.src='https://placehold.co/800x600/e2e8f0/64748b?text=Image+Not+Found'"
+                            loading="lazy" decoding="async"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/e2e8f0/64748b?text=Image+Not+Found'"
                         />
                     </div>
                     <div class="flex justify-between items-center text-[#4A4A4A] px-1 font-normal text-base md:text-lg">
@@ -242,9 +246,20 @@
             });
         });
 
-        window.addEventListener('DOMContentLoaded', () => {
-            renderGallery();
+        // Close the lightbox with the Escape key too
+        document.addEventListener('keydown', (e) => {
+            const lightbox = document.getElementById('image-lightbox');
+            if (e.key === 'Escape' && lightbox && lightbox.style.display === 'flex') {
+                lightbox.style.display = 'none';
+            }
         });
+
+        // This script runs at the end of <body>, so the grid already exists
+        if (document.readyState === 'loading') {
+            window.addEventListener('DOMContentLoaded', () => renderGallery());
+        } else {
+            renderGallery();
+        }
     </script>
 </body>
 </html>

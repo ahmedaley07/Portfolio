@@ -117,9 +117,9 @@ body {
   cursor: pointer;
 }
 
-/* Hover Effect */
+/* Hover Effect (was light grey, which made the white text unreadable) */
 .btn-red:hover {
-  background-color: #f3f4f6;
+  background-color: #c40000;
   transform: scale(1.05);
 }
 

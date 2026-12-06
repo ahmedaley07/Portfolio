@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Ahmed Ali</title>
-
-    <!-- Google Fonts: Manrope, Montserrat, Syne & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:ital,wght@1,900&family=Syne:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/images/icons/logo.svg">
+    <meta name="description" content="Ahmed Ali: designer, web developer and 3D artist from Pakistan. Graphic design, 3D modeling and web development portfolio.">
+    <link rel="stylesheet" href="assets/css/fonts.css">
 
     <!-- FontAwesome for Social & Navigation Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -31,9 +29,10 @@
         }
     </script>
 
-    <link rel="stylesheet" href="typography.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="transition.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/transition.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
 </head>
 <body class="text-white selection:bg-white selection:text-brandRed">
     <!-- Smooth Transition Overlay -->
@@ -63,7 +62,7 @@
     <div id="portfolio-content" class="opacity-0 transition-opacity duration-1000">
         <!-- HERO SECTION -->
         <section class="hero-bg min-h-screen w-full flex flex-col justify-between relative overflow-hidden px-6 py-6 md:px-12 md:py-8">
-            <img id="hero-image" class="absolute inset-0 w-full h-full object-cover pointer-events-none z-0 shrink-image" src="https://raw.githubusercontent.com/driverzero07/Images/main/new%20image%20with%20blur.png" alt="Hero Image">
+            <img id="hero-image" class="absolute inset-0 w-full h-full object-cover pointer-events-none z-0 shrink-image" src="assets/images/profile/hero-bg-blur.webp" alt="Hero Image" fetchpriority="high" decoding="async">
 
             <!-- HEADER PLACEHOLDER -->
             <div id="header-placeholder" class="relative z-20 w-full"></div>
@@ -95,14 +94,14 @@
             <div class="w-full flex flex-col items-center">
                 <div class="text-center w-full mb-16 sm:mb-20">
                     <p class="Sub-heading mb-4">Hi</p>
-                    <h2 class="Heading2 break-words text-balance leading-tight whitespace-normal">I'm Ahmed Ali <span class="inline-flex items-center align-middle mx-1 w-16 h-8 sm:w-20 sm:h-9 md:w-24 md:h-10 rounded-full bg-gray-600 overflow-hidden shadow-inner border border-gray-300"><img src="https://raw.githubusercontent.com/driverzero07/Images/main/my%20image%20Framer%20-%20short.png" loading="lazy" alt="Ahmed Ali" class="w-full h-full object-cover object-top" /></span>, specializing in 3D<br class="hidden sm:inline" />modeling, Graphic design, and Web<br class="hidden sm:inline" />development <span class="inline-flex items-center justify-center align-middle mx-1 w-16 h-8 sm:w-20 sm:h-9 md:w-22 md:h-10 rounded-full bg-red-600 text-white overflow-hidden shadow-md"><img src="https://raw.githubusercontent.com/driverzero07/Images/main/Brain.png" loading="lazy" alt="Brain" class="w-full h-full object-cover" /></span>. I bring ideas to life<br class="hidden sm:inline" />with quality and attention to detail.</h2 >
+                    <h2 class="Heading2 break-words text-balance leading-tight whitespace-normal">I'm Ahmed Ali <span class="inline-flex items-center align-middle mx-1 w-16 h-8 sm:w-20 sm:h-9 md:w-24 md:h-10 rounded-full bg-gray-600 overflow-hidden shadow-inner border border-gray-300"><img src="assets/images/profile/my-image-framer-short.webp" loading="lazy" alt="Ahmed Ali" class="w-full h-full object-cover object-top" /></span>, specializing in 3D<br class="hidden sm:inline" />modeling, Graphic design, and Web<br class="hidden sm:inline" />development <span class="inline-flex items-center justify-center align-middle mx-1 w-16 h-8 sm:w-20 sm:h-9 md:w-22 md:h-10 rounded-full bg-red-600 text-white overflow-hidden shadow-md"><img src="assets/images/icons/brain.webp" loading="lazy" alt="Brain" class="w-full h-full object-cover" /></span>. I bring ideas to life<br class="hidden sm:inline" />with quality and attention to detail.</h2>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
                     <!-- Card 01 -->
                     <div class="relative rounded-[10px] overflow-hidden min-h-[420px] sm:min-h-[460px] flex flex-col justify-between p-6 bg-stone-700 shadow-md group">
-                        <img src="https://raw.githubusercontent.com/driverzero07/Images/refs/heads/main/my%20image%20Framer.png" loading="lazy" alt="Ahmed Profile" class="absolute inset-0 w-full h-full object-cover object-center z-0 opacity-90 transition-transform duration-500 group-hover:scale-105" />
-                        <div class="relative z-10"><img src="https://raw.githubusercontent.com/driverzero07/Images/3be8dc8e6e14a02da2323d9cf85225de8530fcca/Logo.svg" alt="Logo" class="h-10 w-auto"></div>
+                        <img src="assets/images/profile/my-image-framer.webp" loading="lazy" alt="Ahmed Profile" class="absolute inset-0 w-full h-full object-cover object-center z-0 opacity-90 transition-transform duration-500 group-hover:scale-105" />
+                        <div class="relative z-10"><img src="assets/images/icons/logo.svg" alt="Logo" class="h-10 w-auto"></div>
                         <div class="relative z-10 bg-white/95 backdrop-blur-md p-5 rounded-[10px] shadow-xl border border-white/40">
                             <p class="text-[14px] font-medium tracking-[-0.03em] text-gray-500 uppercase mb-2">01 - What I Do?</p>
                             <p class="text-gray-900 font-normal text-[20px] tracking-[-0.01em] leading-snug">Graphic Design, 3D Modeling, Web Development</p>
@@ -111,7 +110,7 @@
 
                     <!-- Card 02 -->
                     <div class="relative rounded-[10px] overflow-hidden min-h-[420px] sm:min-h-[460px] flex flex-col justify-between p-6 bg-[#DBDBDB] border border-gray-300 shadow-md">
-                        <img src="https://raw.githubusercontent.com/driverzero07/Images/3ca9c8f0aa053bac3b751be4df377b618d1493d5/shapes.svg" loading="lazy" alt="Background Shapes" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none z-0" />
+                        <img src="assets/images/icons/shapes.svg" loading="lazy" alt="Background Shapes" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none z-0" />
                         <div class="relative z-10"><p class="text-[14px] font-medium tracking-[-0.03em] text-gray-700 uppercase">02 — CURRENTLY</p></div>
                         <div class="relative z-10 max-w-xs">
                             <p class="text-gray-800 font-normal text-[20px] tracking-[-0.01em] leading-relaxed">Building personal projects, Exploring 3D & interactive design, Improving my development skills</p>
@@ -133,7 +132,7 @@
                                             </textPath>
                                         </text>
                                     </svg>
-                                    <img src="https://raw.githubusercontent.com/driverzero07/Images/refs/heads/main/circle%20croped.png" loading="lazy" alt="Approach Circle Graphic" class="w-full h-auto object-cover object-bottom block" />
+                                    <img src="assets/images/icons/circle-cropped.webp" loading="lazy" alt="Approach Circle Graphic" class="w-full h-auto object-cover object-bottom block" />
                                 </div>
                             </div>
                         </div>
@@ -171,7 +170,7 @@
                     <p class="text-gray-400 text-sm sm:text-base max-w-md mx-auto font-normal leading-relaxed">A collection of personal projects and creative experiments across design, 3D, and web.</p>
                 </div>
                 <div class="relative w-full rounded-[10px] overflow-hidden aspect-[4/3] sm:aspect-[16/9] md:aspect-[21/9] max-h-[750px] shadow-2xl bg-stone-950 group">
-                    <div id="showcase-slide" class="absolute inset-0 w-full h-full bg-cover bg-center transition-all duration-700 ease-in-out" style="background-image: url('https://github.com/driverzero07/Images/blob/main/wide.webp?raw=true');">
+                    <div id="showcase-slide" class="absolute inset-0 w-full h-full bg-cover bg-center transition-all duration-700 ease-in-out" style="background-image: url('assets/images/projects/porsche-911-wide.webp');">
                         <div class="absolute inset-x-0 bottom-0 h-48 sm:h-64 bg-gradient-to-t from-black via-black/80 via-black/30 to-transparent pointer-events-none z-10"></div>
                     </div>
                     <button id="prev-slide-btn" aria-label="Previous Slide" class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white text-black flex items-center justify-center text-sm sm:text-base shadow-xl hover:scale-110 active:scale-95 transition-all duration-300">
@@ -205,11 +204,11 @@
                     <div class="flex flex-col space-y-20 sm:space-y-24 relative z-10">
                         <div class="relative flex items-start">
                             <div class="absolute left-6 sm:left-8 top-6 -translate-x-1/2 w-[45px] h-[45px] rounded-full bg-transparent flex items-center justify-center z-10 overflow-hidden">
-                                <img src="https://raw.githubusercontent.com/driverzero07/Images/9979dec85531604ea792476270a0aec56d8c55f8/Active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
+                                <img src="assets/images/icons/timeline-active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
                             </div>
                             <div class="w-full ml-16 sm:ml-20 bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-5">
                                 <div class="w-[200px] h-[200px] rounded-xl bg-black flex-shrink-0 overflow-hidden">
-                                    <img src="https://raw.githubusercontent.com/driverzero07/Images/main/Explore.png" class="w-full h-full object-cover" alt="Step Name">
+                                    <img src="assets/images/process/explore.webp" class="w-full h-full object-cover" alt="Step Name" loading="lazy" decoding="async">
                                 </div>
                                 <div class="flex flex-col text-left">
                                     <h3 class="text-[32px] font-medium tracking-[-0.03em] text-gray-950 mb-2">Explore</h3>
@@ -219,11 +218,11 @@
                         </div>
                         <div class="relative flex items-start">
                             <div class="absolute left-6 sm:left-8 top-6 -translate-x-1/2 w-[45px] h-[45px] rounded-full bg-transparent flex items-center justify-center z-10 overflow-hidden">
-                                <img src="https://raw.githubusercontent.com/driverzero07/Images/9979dec85531604ea792476270a0aec56d8c55f8/Active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
+                                <img src="assets/images/icons/timeline-active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
                             </div>
                             <div class="w-full ml-16 sm:ml-20 bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-5">
                                 <div class="w-[200px] h-[200px] rounded-xl bg-black flex-shrink-0 overflow-hidden">
-                                    <img src="https://raw.githubusercontent.com/driverzero07/Images/main/Build.png" class="w-full h-full object-cover" alt="Step Name">
+                                    <img src="assets/images/process/build.webp" class="w-full h-full object-cover" alt="Step Name" loading="lazy" decoding="async">
                                 </div>
                                 <div class="flex flex-col text-left">
                                     <h3 class="text-[32px] font-medium tracking-[-0.03em] text-gray-950 mb-2">Build</h3>
@@ -233,11 +232,11 @@
                         </div>
                         <div class="relative flex items-start">
                             <div class="absolute left-6 sm:left-8 top-6 -translate-x-1/2 w-[45px] h-[45px] rounded-full bg-transparent flex items-center justify-center z-10 overflow-hidden">
-                                <img src="https://raw.githubusercontent.com/driverzero07/Images/9979dec85531604ea792476270a0aec56d8c55f8/Active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
+                                <img src="assets/images/icons/timeline-active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
                             </div>
                             <div class="w-full ml-16 sm:ml-20 bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-5">
                                 <div class="w-[200px] h-[200px] rounded-xl bg-black flex-shrink-0 overflow-hidden">
-                                    <img src="https://raw.githubusercontent.com/driverzero07/Images/main/Refine.png" class="w-full h-full object-cover" alt="Step Name">
+                                    <img src="assets/images/process/refine.webp" class="w-full h-full object-cover" alt="Step Name" loading="lazy" decoding="async">
                                 </div>
                                 <div class="flex flex-col text-left">
                                     <h3 class="text-[32px] font-medium tracking-[-0.03em] text-gray-950 mb-2">Refine</h3>
@@ -247,11 +246,11 @@
                         </div>
                         <div class="relative flex items-start">
                             <div class="absolute left-6 sm:left-8 top-6 -translate-x-1/2 w-[45px] h-[45px] rounded-full bg-transparent flex items-center justify-center z-10 overflow-hidden">
-                                <img src="https://raw.githubusercontent.com/driverzero07/Images/9979dec85531604ea792476270a0aec56d8c55f8/Active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
+                                <img src="assets/images/icons/timeline-active.svg" loading="lazy" alt="Active Node" class="w-full h-full object-contain" />
                             </div>
                             <div class="w-full ml-16 sm:ml-20 bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-5">
                                 <div class="w-[200px] h-[200px] rounded-xl bg-black flex-shrink-0 overflow-hidden">
-                                    <img src="https://raw.githubusercontent.com/driverzero07/Images/main/Deliver.png" class="w-full h-full object-cover" alt="Step Name">
+                                    <img src="assets/images/process/deliver.webp" class="w-full h-full object-cover" alt="Step Name" loading="lazy" decoding="async">
                                 </div>
                                 <div class="flex flex-col text-left">
                                     <h3 class="text-[32px] font-medium tracking-[-0.03em] text-gray-950 mb-2">Deliver</h3>
@@ -346,39 +345,41 @@
     <!-- Lenis Smooth Scroll Library -->
     <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@0.2.28/bundled/lenis.js"></script>
     <!-- GSAP & ScrollTrigger & SplitType -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://unpkg.com/split-type"></script>
-    <script src="shared.js"></script>
-    <script src="script.js"></script>
+    <script src="https://unpkg.com/split-type@0.3.4"></script>
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
     <script>
         // 1. Skills Array Data
-// 1. Skills Array Data
 const skillsData = [
     {
         title: "Web Development",
-        img1: "https://raw.githubusercontent.com/driverzero07/Images/main/Headphone_Mockup_1%201.png",
-        img2: "https://raw.githubusercontent.com/driverzero07/Images/main/Rectangle%20217.png"
+        img1: "assets/images/projects/headphone-mockup-card.webp",
+        img2: "assets/images/projects/web-preview.webp"
     },
     {
         title: "3D Modelling and Visualization",
-        img1: "https://raw.githubusercontent.com/driverzero07/Images/main/02.png",
-        img2: "https://raw.githubusercontent.com/driverzero07/Images/main/wide%20blue.png"
+        img1: "assets/images/projects/3d-render-02.webp",
+        img2: "assets/images/projects/wide-blue.webp"
     },
     {
         title: "Product Visualization",
-        img1: "https://raw.githubusercontent.com/driverzero07/Images/main/purse%201.png",
-        img2: "https://raw.githubusercontent.com/driverzero07/Images/main/4.png"
+        img1: "assets/images/projects/purse-card.webp",
+        img2: "assets/images/projects/product-render-04.webp"
     },
     {
         title: "Graphic Design",
-        img1: "https://raw.githubusercontent.com/driverzero07/Images/main/Type%20Design%20mockup.webp",
-        img2: "https://raw.githubusercontent.com/driverzero07/Images/main/Poster_Mockup_3.png"
+        img1: "assets/images/projects/type-design-mockup.webp",
+        img2: "assets/images/projects/poster-mockup.webp"
     },
     {
         title: "UI/UX Design",
-        img1: "https://raw.githubusercontent.com/driverzero07/Images/main/car.png",
-        img2: "https://raw.githubusercontent.com/driverzero07/Images/main/Vitalis.png"
+        img1: "assets/images/projects/car.webp",
+        img2: "assets/images/projects/vitalis.webp"
     }
 ];
 
@@ -395,34 +396,31 @@ function renderSkills() {
         const formattedIndex = skillIndex < 10 ? `0${skillIndex}` : skillIndex;
 
         return `
-            <div 
-                class="skill-row group relative rounded-[10px] transition-all duration-300 cursor-pointer px-6 md:px-12 py-6 flex items-center justify-between w-full bg-transparent text-gray-900 hover:bg-[#e50914] hover:text-white hover:shadow-lg" 
+            <div
+                class="skill-row group relative rounded-[10px] transition-all duration-300 cursor-pointer px-6 md:px-12 py-6 flex items-center justify-between w-full bg-transparent text-gray-900"
                 data-index="${index}"
             >
-
                 <div class="flex items-center space-x-8 md:space-x-16 z-10">
-                    <span class="skill-label text-sm md:text-base font-medium text-gray-400 group-hover:text-white/90 transition-colors duration-300 w-16">
+                    <span class="skill-label text-sm md:text-base font-medium w-16 text-gray-500 transition-colors duration-300">
                         Skill ${formattedIndex}
                     </span>
-                    <h3 class="skill-title text-xl md:text-3xl font-bold tracking-tight text-gray-900 group-hover:text-white transition-colors duration-300">
+                    <h3 class="skill-title text-2xl sm:text-3xl md:text-4xl font-medium tracking-[-0.05em] text-gray-900 transition-colors duration-300">
                         ${item.title}
                     </h3>
                 </div>
 
-
                 <div class="flex items-center space-x-2 z-10">
-                    <span class="text-sm md:text-lg font-medium text-gray-800 group-hover:text-white transition-colors duration-300">Learn more</span>
-                    <span class="text-base md:text-xl text-gray-800 group-hover:text-white transition-transform duration-300 group-hover:translate-x-1">→</span>
+                    <span class="skill-action text-sm sm:text-base md:text-lg font-medium text-gray-900 transition-colors duration-300">Learn more</span>
+                    <span class="skill-action text-base md:text-xl text-gray-900 transition-all duration-300 group-hover:translate-x-1">→</span>
                 </div>
 
-
-                <div class="mockup-cards absolute right-36 -top-10 z-30 transition-all duration-300 opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 pointer-events-none">
+                <div class="mockup-cards absolute right-36 -top-10 z-30 transition-[opacity,transform] duration-300 opacity-0 scale-95 pointer-events-none">
                     <div class="relative w-64 h-36">
                         <div class="absolute right-20 -bottom-2 w-40 h-44 rounded-[10px] overflow-hidden shadow-2xl border border-white/20 transform -rotate-12 group-hover:-rotate-6 transition-transform duration-500 bg-stone-900">
-                            <img src="${item.img1}" class="w-full h-full object-cover" alt="${item.title}" />
+                            <img src="${item.img1}" class="w-full h-full object-cover" alt="${item.title}" loading="lazy" decoding="async" />
                         </div>
                         <div class="absolute right-0 -bottom-6 w-44 h-48 rounded-[10px] overflow-hidden shadow-2xl border border-white/20 transform rotate-6 group-hover:rotate-2 transition-transform duration-500 bg-stone-800">
-                            <img src="${item.img2}" class="w-full h-full object-cover" alt="${item.title}" />
+                            <img src="${item.img2}" class="w-full h-full object-cover" alt="${item.title}" loading="lazy" decoding="async" />
                         </div>
                     </div>
                 </div>

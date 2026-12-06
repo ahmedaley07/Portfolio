@@ -1,0 +1,56 @@
+/* ================================================== */
+/* MOTION HELPERS (used by assets/js/animations.js)   */
+/* ================================================== */
+
+/* Custom cursor grows over links, buttons and cards */
+.dot-cursor {
+    transition: width 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+                height 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+                scale 0.2s ease;
+}
+.dot-cursor.is-hover {
+    width: 56px;
+    height: 56px;
+}
+.dot-cursor.is-down {
+    scale: 0.75;
+}
+
+/* Magnetic buttons lean towards the mouse (CSS "translate", separate from Tailwind transforms) */
+.magnetic {
+    transition: translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.3s ease,
+                color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Top menu pill hides on scroll down */
+.nav-autohide {
+    transition: translate 0.45s cubic-bezier(0.77, 0, 0.18, 1);
+}
+.nav-autohide.nav-hidden {
+    translate: 0 -220%;
+}
+
+/* Scroll progress line */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #e30613;
+    transform: scaleX(0);
+    transform-origin: left center;
+    z-index: 100001;
+    pointer-events: none;
+}
+
+/* Words split for heading reveals stay on one line each */
+.Heading1 .word, .Heading2 .word, .HeadingLarge .word, h2 .word {
+    will-change: transform, opacity;
+}
+
+/* Respect "reduce motion" in the operating system */
+@media (prefers-reduced-motion: reduce) {
+    .dot-cursor, .magnetic, .nav-autohide { transition: none; }
+    .animate-marquee-left, .animate-marquee-right { animation-duration: 60s; }
+}

@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Myself | Ahmed Ali</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/icons/logo.svg">
+  <meta name="description" content="About Ahmed Ali: designer, developer and 3D artist.">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
 
   <!-- FontAwesome for Social & Navigation Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -29,9 +29,10 @@
         }
     </script>
 
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="typography.css">
-  <link rel="stylesheet" href="transition.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/transition.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
 </head>
 <body>
     <!-- Smooth Transition Overlay -->
@@ -59,25 +60,25 @@
         </ul>
 
         <div class="note">
-          <div class="img-box note__thumb" style="background-image: url('https://raw.githubusercontent.com/driverzero07/Images/main/d12e8e6856ef91f99b389648ae910e80.jpg'); background-size: cover; background-position: center;" role="img" aria-label="Image placeholder"></div>
+          <div class="img-box note__thumb" style="background-image: url('../assets/images/about/about-note.webp'); background-size: cover; background-position: center;" role="img" aria-label="Image placeholder"></div>
           <p class="Heading7">I like learning by making things, experimenting with new ideas, and turning concepts into something visual and functional.</p>
         </div>
       </div>
 
-      <div class="img-box intro__photo" style="background-image: url('https://raw.githubusercontent.com/driverzero07/Images/main/My%20image.png'); background-size: cover; background-position: center;" role="img" aria-label="Portrait placeholder"></div>
-    </section>>
+      <div class="img-box intro__photo" style="background-image: url('../assets/images/profile/my-image.webp'); background-size: cover; background-position: center;" role="img" aria-label="Portrait placeholder"></div>
+    </section>
 
     <!-- Statement -->
     <section class="statement px-4 md:px-0">
       <h2 class="HeadingLarge" style="color: black;">
         Hi, I’m Ahmed, a multi-talented
-        <span class="img-box pill pill--a" style="background-image: url('https://raw.githubusercontent.com/driverzero07/Images/main/189251f53cc7a88c07f652df1b25cdce.jpg'); background-size: cover; background-position: center;" role="img" aria-label="Image placeholder"></span>
+        <span class="img-box pill pill--a" style="background-image: url('../assets/images/about/about-pill-a.webp'); background-size: cover; background-position: center;" role="img" aria-label="Image placeholder"></span>
         creative based in Pakistan, working across
-        <span class="img-box pill pill--b" style="background-image: url('https://raw.githubusercontent.com/driverzero07/Images/main/fccda7a3487079a4c1ead43350205c12.jpg'); background-size: cover; background-position: center;" role="img" aria-label="Image placeholder"></span>
+        <span class="img-box pill pill--b" style="background-image: url('../assets/images/about/about-pill-b.webp'); background-size: cover; background-position: center;" role="img" aria-label="Image placeholder"></span>
         graphic design, 3D modelling, and web development.
       </h2>
       <p class="Body" style="margin-top: 20px; ">I enjoy combining visuals and technology to create things that are useful, interesting, and visually engaging.</p>
-    </section>>
+    </section>
 
     <!-- More than looks -->
     <section class="more px-4 md:px-0">
@@ -86,8 +87,8 @@
         <p class="Body" style="margin-top: 20px; ">My work sits somewhere between creativity and technology. I enjoy designing visuals, building 3D worlds, and creating websites that bring ideas to life.</p>
         <p class="Body" style="margin-top: 20px; ">Most of my projects are self-initiated. They give me a space to experiment, learn new tools, solve problems, and continuously improve my skills.</p>
       </div>
-      <div class="img-box more__photo" style="background-image: url('https://raw.githubusercontent.com/driverzero07/Images/main/resplendent_flash_a_Ultra-high-resolutio.jpg'); background-size: cover; background-position: center;" role="img" aria-label="Portrait placeholder"></div>
-    </section>>
+      <div class="img-box more__photo" style="background-image: url('../assets/images/about/about-more.webp'); background-size: cover; background-position: center;" role="img" aria-label="Portrait placeholder"></div>
+    </section>
 
     <!-- FOOTER (Synced with footer.html) -->
     
@@ -97,12 +98,15 @@
   
   <!-- EXTERNAL LIBRARIES (REQUIRED FOR script.js) -->
   <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@0.2.28/bundled/lenis.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://unpkg.com/split-type"></script>
+  <script src="https://unpkg.com/split-type@0.3.4"></script>
 
   <!-- Local scripts -->
-  <script src="shared.js"></script>
-  <script src="script.js"></script>
+  <script src="../components/header.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/animations.js"></script>
 </body>
 </html>
