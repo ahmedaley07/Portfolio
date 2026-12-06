@@ -171,6 +171,13 @@ html, body { overflow-x: hidden; }
 @supports (overflow: clip) {
     html, body { overflow-x: clip; }
 }
+/* Home page: also clip on the main wrapper. Some Android browsers ignore the
+   rule on html/body and zoom the page out if anything sticks out (e.g. while an
+   animation is moving it in). "clip" keeps the sticky Process heading working. */
+#portfolio-content { overflow-x: hidden; }
+@supports (overflow: clip) {
+    #portfolio-content { overflow-x: clip; }
+}
 
 /* Touch screens have no mouse: hide the custom dot (it sat stuck in the top-left corner) */
 @media (hover: none), (pointer: coarse) {
