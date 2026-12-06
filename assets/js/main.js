@@ -377,17 +377,30 @@
         }));
 
         // Curved "Learn → Experiment → Build → Improve" text.
-        // Runs only while the card is on screen (before, it ran on every page, all the time).
+        // The text is the same phrase 4 times; it slides by exactly one phrase
+        // and then jumps back, so the loop is seamless (no visible jump).
+        // Runs only while the card is on screen.
         const curvedTextPath = document.getElementById('curvedTextPath');
         if (curvedTextPath) {
-            let textOffset = -33.33;
+            const SPEED = 0.35;            // svg units per frame (higher = faster)
+            const REPEATS = 4;
+            const textEl = curvedTextPath.parentNode;
+            let unitLength = 0;
+            let textOffset = 0;
             let curvedVisible = true;
             let curvedRunning = false;
+            function measure() {
+                try { unitLength = textEl.getComputedTextLength() / REPEATS; } catch (e) { unitLength = 0; }
+                if (unitLength > 0 && (textOffset > 0 || textOffset < -unitLength)) textOffset = -unitLength;
+            }
             function animateCurvedText() {
                 if (!curvedVisible) { curvedRunning = false; return; }
-                textOffset += 0.06;
-                if (textOffset >= 0) textOffset = -33.33;
-                curvedTextPath.setAttribute('startOffset', textOffset + '%');
+                if (!unitLength) measure();
+                if (unitLength) {
+                    textOffset += SPEED;
+                    if (textOffset >= 0) textOffset -= unitLength;
+                    curvedTextPath.setAttribute('startOffset', textOffset.toFixed(2));
+                }
                 requestAnimationFrame(animateCurvedText);
             }
             function startCurved() {
@@ -395,6 +408,7 @@
                 curvedRunning = true;
                 requestAnimationFrame(animateCurvedText);
             }
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
             const curvedSvg = curvedTextPath.closest('svg');
             if ('IntersectionObserver' in window && curvedSvg) {
                 new IntersectionObserver(entries => {

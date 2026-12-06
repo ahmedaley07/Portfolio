@@ -123,16 +123,16 @@
                         <div class="relative rounded-[10px] overflow-hidden flex-1 p-6 bg-[#e30613] text-white flex flex-col justify-between shadow-md min-h-[230px]">
                             <div class="relative z-10"><p class="text-[14px] font-medium tracking-[-0.03em] text-white/90 uppercase">03 — APPROACH</p></div>
                             <div class="absolute inset-x-0 bottom-0 flex flex-col items-center justify-end pointer-events-none z-10 w-full pb-0">
-                                <div class="relative w-full flex flex-col items-center justify-end">
-                                    <svg viewBox="0 0 400 70" class="w-full h-auto overflow-visible mb-0 z-20 px-2 translate-y-12">
-                                        <path id="circleRimArc" d="M 10,68 A 360,360 0 0,1 390,68" fill="none" stroke="none" />
-                                        <text class="fill-white text-[12px] sm:text-[13px] font-semibold tracking-wider uppercase">
-                                            <textPath id="curvedTextPath" href="#circleRimArc" startOffset="0%">
-                                                Learn &nbsp; → &nbsp; Experiment &nbsp; → &nbsp; Build &nbsp; → &nbsp; Improve &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Learn &nbsp; → &nbsp; Experiment &nbsp; → &nbsp; Build &nbsp; → &nbsp; Improve &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Learn &nbsp; → &nbsp; Experiment &nbsp; → &nbsp; Build &nbsp; → &nbsp; Improve
-                                            </textPath>
+                                <div class="relative w-full">
+                                    <!-- Circle image + text in ONE svg, so the text always follows the circle edge at every screen size.
+                                         Circle in the image: centre (202.5, 307), radius 302. Text path: same centre, radius 314. -->
+                                    <svg viewBox="0 -28 405 164" class="w-full h-auto block" aria-label="Learn, Experiment, Build, Improve">
+                                        <image href="assets/images/icons/circle-cropped.webp" x="0" y="0" width="405" height="136" />
+                                        <path id="circleRimArc" d="M -40,107.5 A 314,314 0 0,1 445,107.5" fill="none" stroke="none" />
+                                        <text fill="#ffffff" font-size="13" font-weight="600" letter-spacing="1.3" style="white-space: pre;">
+                                            <textPath id="curvedTextPath" href="#circleRimArc" startOffset="0">LEARN  →  EXPERIMENT  →  BUILD  →  IMPROVE  →  LEARN  →  EXPERIMENT  →  BUILD  →  IMPROVE  →  LEARN  →  EXPERIMENT  →  BUILD  →  IMPROVE  →  LEARN  →  EXPERIMENT  →  BUILD  →  IMPROVE  →  </textPath>
                                         </text>
                                     </svg>
-                                    <img src="assets/images/icons/circle-cropped.webp" loading="lazy" alt="Approach Circle Graphic" class="w-full h-auto object-cover object-bottom block" />
                                 </div>
                             </div>
                         </div>
