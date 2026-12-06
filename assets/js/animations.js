@@ -368,7 +368,8 @@ const MOTION = {
                 const card = step.querySelector('.rounded-2xl');
                 const dot = step.querySelector('.absolute');
                 if (dot) revealLater('process', dot, { y: 0, opacity: 1, scale: 0, duration: 0.6, ease: 'back.out(2)', clearProps: 'scale,transform' }, step);
-                if (card) revealLater('process', card, { y: 0, x: 50, duration: 0.6 }, step);
+                // Slide in from the right on wide screens; on phones rise up (sideways would push the page wider)
+                if (card) revealLater('process', card, window.innerWidth >= 1024 ? { y: 0, x: 50, duration: 0.6 } : { y: 30, duration: 0.6 }, step);
                 const img = step.querySelector('img[alt="Step Name"]');
                 if (img) {
                     gsap.fromTo(img, { scale: 1.2 }, {
