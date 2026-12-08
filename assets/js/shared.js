@@ -106,5 +106,40 @@ function highlightActivePage() {
     });
 }
 
+/**
+ * iPhone-style edge blur: fixed strips at the top and bottom of the screen
+ * (styles in assets/css/animations.css). Pure CSS, does not block clicks.
+ * To turn it off, set this to false.
+ */
+const EDGE_BLUR = true;
+function addEdgeBlur() {
+    if (!EDGE_BLUR || document.querySelector('.edge-blur')) return;
+    ['top', 'bottom'].forEach(side => {
+        const strip = document.createElement('div');
+        strip.className = `edge-blur edge-blur--${side}`;
+        strip.setAttribute('aria-hidden', 'true');
+        strip.innerHTML = '<div></div>'.repeat(6);
+        document.body.appendChild(strip);
+    });
+    // Top strip only once the page is scrolled (so the logo and menu button are
+    // sharp at the top); bottom strip hides at the very end of the page.
+    const top = document.querySelector('.edge-blur--top');
+    const bottom = document.querySelector('.edge-blur--bottom');
+    let ticking = false;
+    const update = () => {
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        top.classList.toggle('is-off', y < 24);
+        bottom.classList.toggle('is-off', y > max - 24);
+        ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+}
+addEdgeBlur();
+
 // Insert right away (scripts sit at the end of <body>, so the placeholders exist)
 loadComponents();

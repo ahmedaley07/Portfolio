@@ -54,3 +54,55 @@
     .dot-cursor, .magnetic, .nav-autohide { transition: none; }
     .animate-marquee-left, .animate-marquee-right { animation-duration: 60s; }
 }
+
+/* ================================================== */
+/* EDGE BLUR (iPhone-style progressive blur)           */
+/* Fixed strips at the top and bottom of the screen.   */
+/* Several layers, each blurring a bit more, fade into */
+/* each other so the blur grows smoothly to the edge.  */
+/* ================================================== */
+.edge-blur {
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: var(--edge-blur-height, 110px);
+    pointer-events: none;      /* never blocks clicks or scrolling */
+    z-index: 60;               /* above content, below the menu pill (100) and overlays */
+}
+/* (opacity would break backdrop-filter in Chrome, so switch with visibility) */
+.edge-blur.is-off { visibility: hidden; }
+.edge-blur--top { top: 0; }
+.edge-blur--bottom { bottom: 0; }
+
+.edge-blur > div {
+    position: absolute;
+    inset: 0;
+}
+/* Layer strength: 0.5px -> 16px. The masks make each layer cover a thinner band near the edge. */
+.edge-blur > div:nth-child(1) { backdrop-filter: blur(0.5px); -webkit-backdrop-filter: blur(0.5px); }
+.edge-blur > div:nth-child(2) { backdrop-filter: blur(1px);   -webkit-backdrop-filter: blur(1px); }
+.edge-blur > div:nth-child(3) { backdrop-filter: blur(2px);   -webkit-backdrop-filter: blur(2px); }
+.edge-blur > div:nth-child(4) { backdrop-filter: blur(4px);   -webkit-backdrop-filter: blur(4px); }
+.edge-blur > div:nth-child(5) { backdrop-filter: blur(8px);   -webkit-backdrop-filter: blur(8px); }
+.edge-blur > div:nth-child(6) { backdrop-filter: blur(16px);  -webkit-backdrop-filter: blur(16px); }
+
+/* Top strip: strongest at the very top */
+.edge-blur--top > div:nth-child(1) { -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%); mask-image: linear-gradient(to top, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%); }
+.edge-blur--top > div:nth-child(2) { -webkit-mask-image: linear-gradient(to top, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%); mask-image: linear-gradient(to top, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%); }
+.edge-blur--top > div:nth-child(3) { -webkit-mask-image: linear-gradient(to top, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%); mask-image: linear-gradient(to top, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%); }
+.edge-blur--top > div:nth-child(4) { -webkit-mask-image: linear-gradient(to top, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%); mask-image: linear-gradient(to top, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%); }
+.edge-blur--top > div:nth-child(5) { -webkit-mask-image: linear-gradient(to top, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%); mask-image: linear-gradient(to top, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%); }
+.edge-blur--top > div:nth-child(6) { -webkit-mask-image: linear-gradient(to top, transparent 62.5%, #000 75%, #000 100%); mask-image: linear-gradient(to top, transparent 62.5%, #000 75%, #000 100%); }
+
+/* Bottom strip: same, mirrored (strongest at the very bottom) */
+.edge-blur--bottom > div:nth-child(1) { -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%); mask-image: linear-gradient(to bottom, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%); }
+.edge-blur--bottom > div:nth-child(2) { -webkit-mask-image: linear-gradient(to bottom, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%); mask-image: linear-gradient(to bottom, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%); }
+.edge-blur--bottom > div:nth-child(3) { -webkit-mask-image: linear-gradient(to bottom, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%); mask-image: linear-gradient(to bottom, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%); }
+.edge-blur--bottom > div:nth-child(4) { -webkit-mask-image: linear-gradient(to bottom, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%); mask-image: linear-gradient(to bottom, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%); }
+.edge-blur--bottom > div:nth-child(5) { -webkit-mask-image: linear-gradient(to bottom, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%); mask-image: linear-gradient(to bottom, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%); }
+.edge-blur--bottom > div:nth-child(6) { -webkit-mask-image: linear-gradient(to bottom, transparent 62.5%, #000 75%, #000 100%); mask-image: linear-gradient(to bottom, transparent 62.5%, #000 75%, #000 100%); }
+
+/* Phones: thinner strips */
+@media (max-width: 767px) {
+    .edge-blur { --edge-blur-height: 80px; }
+}
