@@ -72,6 +72,10 @@
 /* (opacity would break backdrop-filter in Chrome, so switch with visibility) */
 .edge-blur.is-off { visibility: hidden; }
 .edge-blur--top { top: 0; }
+
+/* Header (logo, menu pill, menu button) always sits ABOVE the blur, so it stays sharp.
+   The menu pill is inside #header-placeholder, whose z-index (20/50) was lower than the blur's 60. */
+#header-placeholder { z-index: 70 !important; }
 .edge-blur--bottom { bottom: 0; }
 
 .edge-blur > div {
